@@ -1,0 +1,27 @@
+div {
+    background: rgb(248, 97, 97);
+    border-radius: 8px;
+    border: 5px solid rgb(0, 0, 0);
+    padding: 5px;
+    margin: 5px;
+    font-size: 30px;
+    color: rgb(0, 0, 0);
+    font-family: 'Courier New', Courier, monospace;
+}
+body {
+    background-color: #ffffff;
+    margin: 0;
+    padding: 0;
+}
+p {
+    text-align: center;
+}
+#title {
+    background: linear-gradient(to right, #7b7979, #000000);
+    padding : 15px;
+    font-size: 25px;
+    text-align: center;
+    color: #ffffff;
+    text-shadow: 3px 3px 4px #000000;
+    
+}
